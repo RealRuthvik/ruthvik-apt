@@ -1,0 +1,16 @@
+name: Test APT Repository
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Test ruthvik APT repository
+        run: |
+          echo "deb [trusted=yes] https://apt.ruthvik.me stable main" | sudo tee /etc/apt/sources.list.d/ruthvik.list
+          sudo apt update
+          sudo apt install -y ruthvik
+          ruthvik
