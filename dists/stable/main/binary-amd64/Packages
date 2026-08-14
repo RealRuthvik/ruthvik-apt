@@ -1,0 +1,13 @@
+Package: ruthvik
+Version: 1.0.0
+Architecture: all
+Maintainer: Ruthvik
+Filename: pool/main/r/ruthvik/ruthvik_1.0.0_all.deb
+Size: 1080
+MD5sum: 3461249c235e83d1bbcc008a199842f7
+SHA1: d23e3113b7e54affc0bdad2092a2fd46515d6401
+SHA256: 50a9d326b80dc4b5c81f2bed87422fdbbadc5d671d7e177de8b04d62185384eb
+Section: utils
+Priority: optimal
+Description: Shri Shri Elden Lord Ruthvik's Command Line Tool. We runnin' linux now.
+
